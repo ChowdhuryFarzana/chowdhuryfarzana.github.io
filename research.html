@@ -180,6 +180,36 @@
             </div>
         </article>
 
+        <!-- PROXY -->
+        <article class="project" id="proxy">
+            <div class="thumb">
+                <svg viewBox="0 0 240 150" role="img" aria-label="Schematic: an AI delegate with a bounded error rate either acts alone or returns a short list of options">
+                    <rect width="240" height="150" fill="#f3f1ec"/>
+                    <defs><marker id="pxa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b636b"/></marker></defs>
+                    <g font-family="Inter, sans-serif" font-size="10.5">
+                        <rect x="14" y="56" width="74" height="38" rx="6" fill="#fff" stroke="#1d6670" stroke-width="1.5"/>
+                        <text x="51" y="72" text-anchor="middle" fill="#1d6670" font-weight="600">AI delegate</text>
+                        <text x="51" y="86" text-anchor="middle" fill="#5b636b" font-size="9.5">risk ≤ α</text>
+                        <path d="M90 66 L136 40" stroke="#5b636b" stroke-width="1.5" fill="none" marker-end="url(#pxa)"/>
+                        <path d="M90 84 L136 108" stroke="#5b636b" stroke-width="1.5" fill="none" marker-end="url(#pxa)"/>
+                        <rect x="140" y="24" width="86" height="30" rx="6" fill="#fff" stroke="#e4e1da"/>
+                        <text x="183" y="43" text-anchor="middle" fill="#1d6670" font-weight="600">act alone ✓</text>
+                        <rect x="140" y="88" width="86" height="44" rx="6" fill="#fff" stroke="#e4e1da"/>
+                        <text x="183" y="102" text-anchor="middle" fill="#c7772d" font-weight="600">short list</text>
+                        <rect x="152" y="108" width="62" height="5" rx="2.5" fill="#d6d1c6"/>
+                        <rect x="152" y="118" width="48" height="5" rx="2.5" fill="#d6d1c6"/>
+                    </g>
+                </svg>
+            </div>
+            <div>
+                <span class="badge">Reliable AI · Ongoing</span>
+                <h3>PROXY: Calibrated AI Delegates for Personal Decision-Making</h3>
+                <div class="meta">In collaboration with Mustafa Sameen, University of Florida · Nov 2026 – Present · <span class="status">Manuscript in preparation for ACL 2027</span></div>
+                <p>We are building a personal <strong>AI delegate</strong> that makes everyday choices on a user's behalf. For each decision it either acts on its own or hands back a short list of options, with a <strong>statistical guarantee</strong> on how often it gets things wrong. My part is the baseline comparison: adapting standard recommender models to each user's decision history and calibrating them under the same rule.</p>
+                <p class="method"><b>Method:</b> Conformal risk control (Learn then Test); sequential and collaborative-filtering recommender baselines.</p>
+            </div>
+        </article>
+
         <!-- AADT pipeline -->
         <article class="project wide" id="aadt">
             <div>

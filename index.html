@@ -72,6 +72,60 @@
         </article>
 
         <article class="project">
+            <a class="thumb" href="research.html#flowsteer" aria-label="Flowsteer">
+                <svg viewBox="0 0 240 150" aria-hidden="true">
+                    <rect width="240" height="150" fill="#f3f1ec"/>
+                    <g stroke="#d6d1c6" stroke-width="1">
+                        <line x1="30" y1="118" x2="222" y2="118"/>
+                        <line x1="30" y1="22" x2="30" y2="118"/>
+                    </g>
+                    <path d="M30 84 L222 84" stroke="#8a929a" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+                    <path d="M30 106 C 60 104, 78 40, 112 36 C 146 32, 160 92, 190 98 C 204 101, 214 100, 222 100" stroke="#1d6670" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <g font-family="Inter, sans-serif" font-size="10.5">
+                        <text x="184" y="78" fill="#5b636b">uniform</text>
+                        <text x="120" y="30" fill="#1d6670" font-weight="600">adaptive</text>
+                        <text x="96" y="136" fill="#5b636b">denoising step t</text>
+                        <text x="12" y="70" fill="#5b636b" transform="rotate(-90 12 70)">steering</text>
+                    </g>
+                </svg>
+            </a>
+            <div>
+                <h3><a href="research.html#flowsteer">Flowsteer: Adaptive Steering for Diffusion Language Models</a></h3>
+                <p>An ODE-inspired method that learns how strongly to steer a diffusion language model's hidden representations at each denoising step, instead of steering uniformly. <span class="status">Ongoing · with Yale University</span></p>
+                <p class="method"><b>Method:</b> Learned time-dependent potentials; gradient-flow steering; LLaDA and Dream.</p>
+                <a class="more" href="research.html#flowsteer">Explore the project →</a>
+            </div>
+        </article>
+
+        <article class="project">
+            <a class="thumb" href="research.html#proxy" aria-label="PROXY">
+                <svg viewBox="0 0 240 150" aria-hidden="true">
+                    <rect width="240" height="150" fill="#f3f1ec"/>
+                    <defs><marker id="pxh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b636b"/></marker></defs>
+                    <g font-family="Inter, sans-serif" font-size="10.5">
+                        <rect x="14" y="56" width="74" height="38" rx="6" fill="#fff" stroke="#1d6670" stroke-width="1.5"/>
+                        <text x="51" y="72" text-anchor="middle" fill="#1d6670" font-weight="600">AI delegate</text>
+                        <text x="51" y="86" text-anchor="middle" fill="#5b636b" font-size="9.5">risk ≤ α</text>
+                        <path d="M90 66 L136 40" stroke="#5b636b" stroke-width="1.5" fill="none" marker-end="url(#pxh)"/>
+                        <path d="M90 84 L136 108" stroke="#5b636b" stroke-width="1.5" fill="none" marker-end="url(#pxh)"/>
+                        <rect x="140" y="24" width="86" height="30" rx="6" fill="#fff" stroke="#e4e1da"/>
+                        <text x="183" y="43" text-anchor="middle" fill="#1d6670" font-weight="600">act alone ✓</text>
+                        <rect x="140" y="88" width="86" height="44" rx="6" fill="#fff" stroke="#e4e1da"/>
+                        <text x="183" y="102" text-anchor="middle" fill="#c7772d" font-weight="600">short list</text>
+                        <rect x="152" y="108" width="62" height="5" rx="2.5" fill="#d6d1c6"/>
+                        <rect x="152" y="118" width="48" height="5" rx="2.5" fill="#d6d1c6"/>
+                    </g>
+                </svg>
+            </a>
+            <div>
+                <h3><a href="research.html#proxy">PROXY: Calibrated AI Delegates for Personal Decision-Making</a></h3>
+                <p>A personal AI delegate that either makes a choice for the user or returns a short list, with a statistical guarantee on its error rate. <span class="status">Manuscript in preparation for ACL 2027</span></p>
+                <p class="method"><b>Method:</b> Conformal risk control; recommender-system baselines.</p>
+                <a class="more" href="research.html#proxy">Explore the project →</a>
+            </div>
+        </article>
+
+        <article class="project">
             <a class="thumb" href="research.html#tmc" aria-label="Turning movement count estimation">
                 <svg viewBox="0 0 240 150" aria-hidden="true">
                     <rect width="240" height="150" fill="#f3f1ec"/>
