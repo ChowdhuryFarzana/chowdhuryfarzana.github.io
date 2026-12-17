@@ -86,6 +86,16 @@
         if ((e.metaKey || e.ctrlKey) && ['s', 'p'].includes(e.key.toLowerCase())) e.preventDefault();
     });
 
+    // deep link: page.html#view=<id> opens that document on load
+    function openFromHash() {
+        const m = location.hash.match(/^#view=([\w-]+)$/);
+        if (!m) return;
+        const trigger = document.querySelector('[data-view="' + m[1] + '"]');
+        if (trigger) open(trigger);
+    }
+    window.addEventListener('hashchange', openFromHash);
+    openFromHash();
+
     viewer.addEventListener('contextmenu', function (e) { e.preventDefault(); });
     viewer.addEventListener('dragstart', function (e) { e.preventDefault(); });
 })();
